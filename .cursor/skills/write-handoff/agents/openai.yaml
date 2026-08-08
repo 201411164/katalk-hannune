@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Handoff"
+  short_description: "Summarize decisions, files, tests, and next actions."
+  default_prompt: "Use $write-handoff to create a concise handoff for the next session."

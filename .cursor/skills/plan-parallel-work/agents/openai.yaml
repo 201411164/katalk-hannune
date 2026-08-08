@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Parallel Work"
+  short_description: "Split only independent tasks and prevent file conflicts."
+  default_prompt: "Use $plan-parallel-work to separate independent and sequential tasks."

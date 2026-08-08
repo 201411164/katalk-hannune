@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ship Web App"
+  short_description: "Connect Supabase, publish to GitHub, and deploy on Vercel."
+  default_prompt: "Use $ship-web-app to prepare this Vite app for Supabase, GitHub, and Vercel."

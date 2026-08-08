@@ -1,0 +1,4 @@
+interface:
+  display_name: "Challenge Idea"
+  short_description: "Find fatal assumptions before you start building."
+  default_prompt: "Use $challenge-idea to challenge this service idea before implementation."
